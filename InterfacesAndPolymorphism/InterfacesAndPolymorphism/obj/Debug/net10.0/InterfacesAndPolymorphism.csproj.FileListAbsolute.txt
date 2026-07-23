@@ -1,0 +1,14 @@
+/Users/vendease/Documents/Projects/c_sharp/InterfacesAndPolymorphism/InterfacesAndPolymorphism/bin/Debug/net10.0/InterfacesAndPolymorphism
+/Users/vendease/Documents/Projects/c_sharp/InterfacesAndPolymorphism/InterfacesAndPolymorphism/bin/Debug/net10.0/InterfacesAndPolymorphism.deps.json
+/Users/vendease/Documents/Projects/c_sharp/InterfacesAndPolymorphism/InterfacesAndPolymorphism/bin/Debug/net10.0/InterfacesAndPolymorphism.runtimeconfig.json
+/Users/vendease/Documents/Projects/c_sharp/InterfacesAndPolymorphism/InterfacesAndPolymorphism/bin/Debug/net10.0/InterfacesAndPolymorphism.dll
+/Users/vendease/Documents/Projects/c_sharp/InterfacesAndPolymorphism/InterfacesAndPolymorphism/bin/Debug/net10.0/InterfacesAndPolymorphism.pdb
+/Users/vendease/Documents/Projects/c_sharp/InterfacesAndPolymorphism/InterfacesAndPolymorphism/obj/Debug/net10.0/InterfacesAndPolymorphism.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vendease/Documents/Projects/c_sharp/InterfacesAndPolymorphism/InterfacesAndPolymorphism/obj/Debug/net10.0/InterfacesAndPolymorphism.AssemblyInfoInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/InterfacesAndPolymorphism/InterfacesAndPolymorphism/obj/Debug/net10.0/InterfacesAndPolymorphism.AssemblyInfo.cs
+/Users/vendease/Documents/Projects/c_sharp/InterfacesAndPolymorphism/InterfacesAndPolymorphism/obj/Debug/net10.0/InterfacesAndPolymorphism.csproj.CoreCompileInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/InterfacesAndPolymorphism/InterfacesAndPolymorphism/obj/Debug/net10.0/InterfacesAndPolymorphism.dll
+/Users/vendease/Documents/Projects/c_sharp/InterfacesAndPolymorphism/InterfacesAndPolymorphism/obj/Debug/net10.0/refint/InterfacesAndPolymorphism.dll
+/Users/vendease/Documents/Projects/c_sharp/InterfacesAndPolymorphism/InterfacesAndPolymorphism/obj/Debug/net10.0/InterfacesAndPolymorphism.pdb
+/Users/vendease/Documents/Projects/c_sharp/InterfacesAndPolymorphism/InterfacesAndPolymorphism/obj/Debug/net10.0/InterfacesAndPolymorphism.genruntimeconfig.cache
+/Users/vendease/Documents/Projects/c_sharp/InterfacesAndPolymorphism/InterfacesAndPolymorphism/obj/Debug/net10.0/ref/InterfacesAndPolymorphism.dll

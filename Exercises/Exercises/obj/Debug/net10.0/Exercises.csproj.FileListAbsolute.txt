@@ -1,0 +1,14 @@
+/Users/vendease/Documents/Projects/c_sharp/Exercises/Exercises/bin/Debug/net10.0/Exercises
+/Users/vendease/Documents/Projects/c_sharp/Exercises/Exercises/bin/Debug/net10.0/Exercises.deps.json
+/Users/vendease/Documents/Projects/c_sharp/Exercises/Exercises/bin/Debug/net10.0/Exercises.runtimeconfig.json
+/Users/vendease/Documents/Projects/c_sharp/Exercises/Exercises/bin/Debug/net10.0/Exercises.dll
+/Users/vendease/Documents/Projects/c_sharp/Exercises/Exercises/bin/Debug/net10.0/Exercises.pdb
+/Users/vendease/Documents/Projects/c_sharp/Exercises/Exercises/obj/Debug/net10.0/Exercises.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vendease/Documents/Projects/c_sharp/Exercises/Exercises/obj/Debug/net10.0/Exercises.AssemblyInfoInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/Exercises/Exercises/obj/Debug/net10.0/Exercises.AssemblyInfo.cs
+/Users/vendease/Documents/Projects/c_sharp/Exercises/Exercises/obj/Debug/net10.0/Exercises.csproj.CoreCompileInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/Exercises/Exercises/obj/Debug/net10.0/Exercises.dll
+/Users/vendease/Documents/Projects/c_sharp/Exercises/Exercises/obj/Debug/net10.0/refint/Exercises.dll
+/Users/vendease/Documents/Projects/c_sharp/Exercises/Exercises/obj/Debug/net10.0/Exercises.pdb
+/Users/vendease/Documents/Projects/c_sharp/Exercises/Exercises/obj/Debug/net10.0/Exercises.genruntimeconfig.cache
+/Users/vendease/Documents/Projects/c_sharp/Exercises/Exercises/obj/Debug/net10.0/ref/Exercises.dll

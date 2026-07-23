@@ -1,0 +1,14 @@
+/Users/vendease/Documents/Projects/c_sharp/CSharpIntermediate/bin/Debug/net10.0/CSharpIntermediate
+/Users/vendease/Documents/Projects/c_sharp/CSharpIntermediate/bin/Debug/net10.0/CSharpIntermediate.deps.json
+/Users/vendease/Documents/Projects/c_sharp/CSharpIntermediate/bin/Debug/net10.0/CSharpIntermediate.runtimeconfig.json
+/Users/vendease/Documents/Projects/c_sharp/CSharpIntermediate/bin/Debug/net10.0/CSharpIntermediate.dll
+/Users/vendease/Documents/Projects/c_sharp/CSharpIntermediate/bin/Debug/net10.0/CSharpIntermediate.pdb
+/Users/vendease/Documents/Projects/c_sharp/CSharpIntermediate/obj/Debug/net10.0/CSharpIntermediate.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vendease/Documents/Projects/c_sharp/CSharpIntermediate/obj/Debug/net10.0/CSharpIntermediate.AssemblyInfoInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/CSharpIntermediate/obj/Debug/net10.0/CSharpIntermediate.AssemblyInfo.cs
+/Users/vendease/Documents/Projects/c_sharp/CSharpIntermediate/obj/Debug/net10.0/CSharpIntermediate.csproj.CoreCompileInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/CSharpIntermediate/obj/Debug/net10.0/CSharpIntermediate.dll
+/Users/vendease/Documents/Projects/c_sharp/CSharpIntermediate/obj/Debug/net10.0/refint/CSharpIntermediate.dll
+/Users/vendease/Documents/Projects/c_sharp/CSharpIntermediate/obj/Debug/net10.0/CSharpIntermediate.pdb
+/Users/vendease/Documents/Projects/c_sharp/CSharpIntermediate/obj/Debug/net10.0/CSharpIntermediate.genruntimeconfig.cache
+/Users/vendease/Documents/Projects/c_sharp/CSharpIntermediate/obj/Debug/net10.0/ref/CSharpIntermediate.dll

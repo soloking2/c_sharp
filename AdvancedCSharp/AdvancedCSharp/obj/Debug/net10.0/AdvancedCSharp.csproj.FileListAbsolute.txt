@@ -1,0 +1,14 @@
+/Users/vendease/Documents/Projects/c_sharp/AdvancedCSharp/AdvancedCSharp/bin/Debug/net10.0/AdvancedCSharp
+/Users/vendease/Documents/Projects/c_sharp/AdvancedCSharp/AdvancedCSharp/bin/Debug/net10.0/AdvancedCSharp.deps.json
+/Users/vendease/Documents/Projects/c_sharp/AdvancedCSharp/AdvancedCSharp/bin/Debug/net10.0/AdvancedCSharp.runtimeconfig.json
+/Users/vendease/Documents/Projects/c_sharp/AdvancedCSharp/AdvancedCSharp/bin/Debug/net10.0/AdvancedCSharp.dll
+/Users/vendease/Documents/Projects/c_sharp/AdvancedCSharp/AdvancedCSharp/bin/Debug/net10.0/AdvancedCSharp.pdb
+/Users/vendease/Documents/Projects/c_sharp/AdvancedCSharp/AdvancedCSharp/obj/Debug/net10.0/AdvancedCSharp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vendease/Documents/Projects/c_sharp/AdvancedCSharp/AdvancedCSharp/obj/Debug/net10.0/AdvancedCSharp.AssemblyInfoInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/AdvancedCSharp/AdvancedCSharp/obj/Debug/net10.0/AdvancedCSharp.AssemblyInfo.cs
+/Users/vendease/Documents/Projects/c_sharp/AdvancedCSharp/AdvancedCSharp/obj/Debug/net10.0/AdvancedCSharp.csproj.CoreCompileInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/AdvancedCSharp/AdvancedCSharp/obj/Debug/net10.0/AdvancedCSharp.dll
+/Users/vendease/Documents/Projects/c_sharp/AdvancedCSharp/AdvancedCSharp/obj/Debug/net10.0/refint/AdvancedCSharp.dll
+/Users/vendease/Documents/Projects/c_sharp/AdvancedCSharp/AdvancedCSharp/obj/Debug/net10.0/AdvancedCSharp.pdb
+/Users/vendease/Documents/Projects/c_sharp/AdvancedCSharp/AdvancedCSharp/obj/Debug/net10.0/AdvancedCSharp.genruntimeconfig.cache
+/Users/vendease/Documents/Projects/c_sharp/AdvancedCSharp/AdvancedCSharp/obj/Debug/net10.0/ref/AdvancedCSharp.dll

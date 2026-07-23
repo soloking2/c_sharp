@@ -1,0 +1,14 @@
+/Users/vendease/Documents/Projects/c_sharp/Arrays/Arrays/bin/Debug/net10.0/Arrays
+/Users/vendease/Documents/Projects/c_sharp/Arrays/Arrays/bin/Debug/net10.0/Arrays.deps.json
+/Users/vendease/Documents/Projects/c_sharp/Arrays/Arrays/bin/Debug/net10.0/Arrays.runtimeconfig.json
+/Users/vendease/Documents/Projects/c_sharp/Arrays/Arrays/bin/Debug/net10.0/Arrays.dll
+/Users/vendease/Documents/Projects/c_sharp/Arrays/Arrays/bin/Debug/net10.0/Arrays.pdb
+/Users/vendease/Documents/Projects/c_sharp/Arrays/Arrays/obj/Debug/net10.0/Arrays.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vendease/Documents/Projects/c_sharp/Arrays/Arrays/obj/Debug/net10.0/Arrays.AssemblyInfoInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/Arrays/Arrays/obj/Debug/net10.0/Arrays.AssemblyInfo.cs
+/Users/vendease/Documents/Projects/c_sharp/Arrays/Arrays/obj/Debug/net10.0/Arrays.csproj.CoreCompileInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/Arrays/Arrays/obj/Debug/net10.0/Arrays.dll
+/Users/vendease/Documents/Projects/c_sharp/Arrays/Arrays/obj/Debug/net10.0/refint/Arrays.dll
+/Users/vendease/Documents/Projects/c_sharp/Arrays/Arrays/obj/Debug/net10.0/Arrays.pdb
+/Users/vendease/Documents/Projects/c_sharp/Arrays/Arrays/obj/Debug/net10.0/Arrays.genruntimeconfig.cache
+/Users/vendease/Documents/Projects/c_sharp/Arrays/Arrays/obj/Debug/net10.0/ref/Arrays.dll

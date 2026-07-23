@@ -1,0 +1,14 @@
+/Users/vendease/Documents/Projects/c_sharp/HelloWorld/bin/Debug/net10.0/HelloWorld
+/Users/vendease/Documents/Projects/c_sharp/HelloWorld/bin/Debug/net10.0/HelloWorld.deps.json
+/Users/vendease/Documents/Projects/c_sharp/HelloWorld/bin/Debug/net10.0/HelloWorld.runtimeconfig.json
+/Users/vendease/Documents/Projects/c_sharp/HelloWorld/bin/Debug/net10.0/HelloWorld.dll
+/Users/vendease/Documents/Projects/c_sharp/HelloWorld/bin/Debug/net10.0/HelloWorld.pdb
+/Users/vendease/Documents/Projects/c_sharp/HelloWorld/obj/Debug/net10.0/HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vendease/Documents/Projects/c_sharp/HelloWorld/obj/Debug/net10.0/HelloWorld.AssemblyInfoInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/HelloWorld/obj/Debug/net10.0/HelloWorld.AssemblyInfo.cs
+/Users/vendease/Documents/Projects/c_sharp/HelloWorld/obj/Debug/net10.0/HelloWorld.csproj.CoreCompileInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/HelloWorld/obj/Debug/net10.0/HelloWorld.dll
+/Users/vendease/Documents/Projects/c_sharp/HelloWorld/obj/Debug/net10.0/refint/HelloWorld.dll
+/Users/vendease/Documents/Projects/c_sharp/HelloWorld/obj/Debug/net10.0/HelloWorld.pdb
+/Users/vendease/Documents/Projects/c_sharp/HelloWorld/obj/Debug/net10.0/HelloWorld.genruntimeconfig.cache
+/Users/vendease/Documents/Projects/c_sharp/HelloWorld/obj/Debug/net10.0/ref/HelloWorld.dll

@@ -1,0 +1,14 @@
+/Users/vendease/Documents/Projects/c_sharp/WorkflowEngine/WorkflowEngine/bin/Debug/net10.0/WorkflowEngine
+/Users/vendease/Documents/Projects/c_sharp/WorkflowEngine/WorkflowEngine/bin/Debug/net10.0/WorkflowEngine.deps.json
+/Users/vendease/Documents/Projects/c_sharp/WorkflowEngine/WorkflowEngine/bin/Debug/net10.0/WorkflowEngine.runtimeconfig.json
+/Users/vendease/Documents/Projects/c_sharp/WorkflowEngine/WorkflowEngine/bin/Debug/net10.0/WorkflowEngine.dll
+/Users/vendease/Documents/Projects/c_sharp/WorkflowEngine/WorkflowEngine/bin/Debug/net10.0/WorkflowEngine.pdb
+/Users/vendease/Documents/Projects/c_sharp/WorkflowEngine/WorkflowEngine/obj/Debug/net10.0/WorkflowEngine.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vendease/Documents/Projects/c_sharp/WorkflowEngine/WorkflowEngine/obj/Debug/net10.0/WorkflowEngine.AssemblyInfoInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/WorkflowEngine/WorkflowEngine/obj/Debug/net10.0/WorkflowEngine.AssemblyInfo.cs
+/Users/vendease/Documents/Projects/c_sharp/WorkflowEngine/WorkflowEngine/obj/Debug/net10.0/WorkflowEngine.csproj.CoreCompileInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/WorkflowEngine/WorkflowEngine/obj/Debug/net10.0/WorkflowEngine.dll
+/Users/vendease/Documents/Projects/c_sharp/WorkflowEngine/WorkflowEngine/obj/Debug/net10.0/refint/WorkflowEngine.dll
+/Users/vendease/Documents/Projects/c_sharp/WorkflowEngine/WorkflowEngine/obj/Debug/net10.0/WorkflowEngine.pdb
+/Users/vendease/Documents/Projects/c_sharp/WorkflowEngine/WorkflowEngine/obj/Debug/net10.0/WorkflowEngine.genruntimeconfig.cache
+/Users/vendease/Documents/Projects/c_sharp/WorkflowEngine/WorkflowEngine/obj/Debug/net10.0/ref/WorkflowEngine.dll

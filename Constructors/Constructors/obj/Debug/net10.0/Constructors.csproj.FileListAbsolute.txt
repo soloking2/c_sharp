@@ -1,0 +1,14 @@
+/Users/vendease/Documents/Projects/c_sharp/Constructors/Constructors/bin/Debug/net10.0/Constructors
+/Users/vendease/Documents/Projects/c_sharp/Constructors/Constructors/bin/Debug/net10.0/Constructors.deps.json
+/Users/vendease/Documents/Projects/c_sharp/Constructors/Constructors/bin/Debug/net10.0/Constructors.runtimeconfig.json
+/Users/vendease/Documents/Projects/c_sharp/Constructors/Constructors/bin/Debug/net10.0/Constructors.dll
+/Users/vendease/Documents/Projects/c_sharp/Constructors/Constructors/bin/Debug/net10.0/Constructors.pdb
+/Users/vendease/Documents/Projects/c_sharp/Constructors/Constructors/obj/Debug/net10.0/Constructors.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vendease/Documents/Projects/c_sharp/Constructors/Constructors/obj/Debug/net10.0/Constructors.AssemblyInfoInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/Constructors/Constructors/obj/Debug/net10.0/Constructors.AssemblyInfo.cs
+/Users/vendease/Documents/Projects/c_sharp/Constructors/Constructors/obj/Debug/net10.0/Constructors.csproj.CoreCompileInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/Constructors/Constructors/obj/Debug/net10.0/Constructors.dll
+/Users/vendease/Documents/Projects/c_sharp/Constructors/Constructors/obj/Debug/net10.0/refint/Constructors.dll
+/Users/vendease/Documents/Projects/c_sharp/Constructors/Constructors/obj/Debug/net10.0/Constructors.pdb
+/Users/vendease/Documents/Projects/c_sharp/Constructors/Constructors/obj/Debug/net10.0/Constructors.genruntimeconfig.cache
+/Users/vendease/Documents/Projects/c_sharp/Constructors/Constructors/obj/Debug/net10.0/ref/Constructors.dll

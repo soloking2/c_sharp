@@ -1,0 +1,14 @@
+/Users/vendease/Documents/Projects/c_sharp/MethodOverriding/MethodOverriding/bin/Debug/net10.0/MethodOverriding
+/Users/vendease/Documents/Projects/c_sharp/MethodOverriding/MethodOverriding/bin/Debug/net10.0/MethodOverriding.deps.json
+/Users/vendease/Documents/Projects/c_sharp/MethodOverriding/MethodOverriding/bin/Debug/net10.0/MethodOverriding.runtimeconfig.json
+/Users/vendease/Documents/Projects/c_sharp/MethodOverriding/MethodOverriding/bin/Debug/net10.0/MethodOverriding.dll
+/Users/vendease/Documents/Projects/c_sharp/MethodOverriding/MethodOverriding/bin/Debug/net10.0/MethodOverriding.pdb
+/Users/vendease/Documents/Projects/c_sharp/MethodOverriding/MethodOverriding/obj/Debug/net10.0/MethodOverriding.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vendease/Documents/Projects/c_sharp/MethodOverriding/MethodOverriding/obj/Debug/net10.0/MethodOverriding.AssemblyInfoInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/MethodOverriding/MethodOverriding/obj/Debug/net10.0/MethodOverriding.AssemblyInfo.cs
+/Users/vendease/Documents/Projects/c_sharp/MethodOverriding/MethodOverriding/obj/Debug/net10.0/MethodOverriding.csproj.CoreCompileInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/MethodOverriding/MethodOverriding/obj/Debug/net10.0/MethodOverriding.dll
+/Users/vendease/Documents/Projects/c_sharp/MethodOverriding/MethodOverriding/obj/Debug/net10.0/refint/MethodOverriding.dll
+/Users/vendease/Documents/Projects/c_sharp/MethodOverriding/MethodOverriding/obj/Debug/net10.0/MethodOverriding.pdb
+/Users/vendease/Documents/Projects/c_sharp/MethodOverriding/MethodOverriding/obj/Debug/net10.0/MethodOverriding.genruntimeconfig.cache
+/Users/vendease/Documents/Projects/c_sharp/MethodOverriding/MethodOverriding/obj/Debug/net10.0/ref/MethodOverriding.dll

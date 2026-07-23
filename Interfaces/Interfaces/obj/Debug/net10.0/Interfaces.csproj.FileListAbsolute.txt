@@ -1,0 +1,14 @@
+/Users/vendease/Documents/Projects/c_sharp/Interfaces/Interfaces/bin/Debug/net10.0/Interfaces
+/Users/vendease/Documents/Projects/c_sharp/Interfaces/Interfaces/bin/Debug/net10.0/Interfaces.deps.json
+/Users/vendease/Documents/Projects/c_sharp/Interfaces/Interfaces/bin/Debug/net10.0/Interfaces.runtimeconfig.json
+/Users/vendease/Documents/Projects/c_sharp/Interfaces/Interfaces/bin/Debug/net10.0/Interfaces.dll
+/Users/vendease/Documents/Projects/c_sharp/Interfaces/Interfaces/bin/Debug/net10.0/Interfaces.pdb
+/Users/vendease/Documents/Projects/c_sharp/Interfaces/Interfaces/obj/Debug/net10.0/Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vendease/Documents/Projects/c_sharp/Interfaces/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfoInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/Interfaces/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfo.cs
+/Users/vendease/Documents/Projects/c_sharp/Interfaces/Interfaces/obj/Debug/net10.0/Interfaces.csproj.CoreCompileInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/Interfaces/Interfaces/obj/Debug/net10.0/Interfaces.dll
+/Users/vendease/Documents/Projects/c_sharp/Interfaces/Interfaces/obj/Debug/net10.0/refint/Interfaces.dll
+/Users/vendease/Documents/Projects/c_sharp/Interfaces/Interfaces/obj/Debug/net10.0/Interfaces.pdb
+/Users/vendease/Documents/Projects/c_sharp/Interfaces/Interfaces/obj/Debug/net10.0/Interfaces.genruntimeconfig.cache
+/Users/vendease/Documents/Projects/c_sharp/Interfaces/Interfaces/obj/Debug/net10.0/ref/Interfaces.dll

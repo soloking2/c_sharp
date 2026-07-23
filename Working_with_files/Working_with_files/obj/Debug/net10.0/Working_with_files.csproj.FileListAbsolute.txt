@@ -1,0 +1,14 @@
+/Users/vendease/Documents/Projects/c_sharp/Working_with_files/Working_with_files/bin/Debug/net10.0/Working_with_files
+/Users/vendease/Documents/Projects/c_sharp/Working_with_files/Working_with_files/bin/Debug/net10.0/Working_with_files.deps.json
+/Users/vendease/Documents/Projects/c_sharp/Working_with_files/Working_with_files/bin/Debug/net10.0/Working_with_files.runtimeconfig.json
+/Users/vendease/Documents/Projects/c_sharp/Working_with_files/Working_with_files/bin/Debug/net10.0/Working_with_files.dll
+/Users/vendease/Documents/Projects/c_sharp/Working_with_files/Working_with_files/bin/Debug/net10.0/Working_with_files.pdb
+/Users/vendease/Documents/Projects/c_sharp/Working_with_files/Working_with_files/obj/Debug/net10.0/Working_with_files.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vendease/Documents/Projects/c_sharp/Working_with_files/Working_with_files/obj/Debug/net10.0/Working_with_files.AssemblyInfoInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/Working_with_files/Working_with_files/obj/Debug/net10.0/Working_with_files.AssemblyInfo.cs
+/Users/vendease/Documents/Projects/c_sharp/Working_with_files/Working_with_files/obj/Debug/net10.0/Working_with_files.csproj.CoreCompileInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/Working_with_files/Working_with_files/obj/Debug/net10.0/Working_with_files.dll
+/Users/vendease/Documents/Projects/c_sharp/Working_with_files/Working_with_files/obj/Debug/net10.0/refint/Working_with_files.dll
+/Users/vendease/Documents/Projects/c_sharp/Working_with_files/Working_with_files/obj/Debug/net10.0/Working_with_files.pdb
+/Users/vendease/Documents/Projects/c_sharp/Working_with_files/Working_with_files/obj/Debug/net10.0/Working_with_files.genruntimeconfig.cache
+/Users/vendease/Documents/Projects/c_sharp/Working_with_files/Working_with_files/obj/Debug/net10.0/ref/Working_with_files.dll

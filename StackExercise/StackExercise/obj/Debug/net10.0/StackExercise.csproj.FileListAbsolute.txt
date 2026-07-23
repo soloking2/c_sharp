@@ -1,0 +1,14 @@
+/Users/vendease/Documents/Projects/c_sharp/StackExercise/StackExercise/bin/Debug/net10.0/StackExercise
+/Users/vendease/Documents/Projects/c_sharp/StackExercise/StackExercise/bin/Debug/net10.0/StackExercise.deps.json
+/Users/vendease/Documents/Projects/c_sharp/StackExercise/StackExercise/bin/Debug/net10.0/StackExercise.runtimeconfig.json
+/Users/vendease/Documents/Projects/c_sharp/StackExercise/StackExercise/bin/Debug/net10.0/StackExercise.dll
+/Users/vendease/Documents/Projects/c_sharp/StackExercise/StackExercise/bin/Debug/net10.0/StackExercise.pdb
+/Users/vendease/Documents/Projects/c_sharp/StackExercise/StackExercise/obj/Debug/net10.0/StackExercise.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vendease/Documents/Projects/c_sharp/StackExercise/StackExercise/obj/Debug/net10.0/StackExercise.AssemblyInfoInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/StackExercise/StackExercise/obj/Debug/net10.0/StackExercise.AssemblyInfo.cs
+/Users/vendease/Documents/Projects/c_sharp/StackExercise/StackExercise/obj/Debug/net10.0/StackExercise.csproj.CoreCompileInputs.cache
+/Users/vendease/Documents/Projects/c_sharp/StackExercise/StackExercise/obj/Debug/net10.0/StackExercise.dll
+/Users/vendease/Documents/Projects/c_sharp/StackExercise/StackExercise/obj/Debug/net10.0/refint/StackExercise.dll
+/Users/vendease/Documents/Projects/c_sharp/StackExercise/StackExercise/obj/Debug/net10.0/StackExercise.pdb
+/Users/vendease/Documents/Projects/c_sharp/StackExercise/StackExercise/obj/Debug/net10.0/StackExercise.genruntimeconfig.cache
+/Users/vendease/Documents/Projects/c_sharp/StackExercise/StackExercise/obj/Debug/net10.0/ref/StackExercise.dll
